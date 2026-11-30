@@ -53,11 +53,11 @@
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
+| **centrumek** | daydreamsTrader | timeout ❌ | 29/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/5r2/pkp2P2/8/8/3Np3/PPP1R3/2K5 w - - 1 38">Link</a> | Blitz |
+| Baruchungar | **centrumek** | win 🥇 | 29/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=4kb1r/ppp2pp1/7p/8/2P5/1P2P2b/P2Q1PqP/R3R2K w k - 3 19">Link</a> | Blitz |
 | **centrumek** | k4krish20 | checkmated ❌ | 28/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3r1rk1/pp3ppp/4p3/P7/4pQ2/2P1P3/1P2KR2/R1Bq4 w - - 5 25">Link</a> | Blitz |
 | **centrumek** | fieler20 | win 🥇 | 28/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6k1/RQ3p2/7p/5N2/2P2P2/6KP/4r3/8 b - - 2 33">Link</a> | Blitz |
 | Gustoba | **centrumek** | abandoned  | 27/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=rnbqkbnr/ppp2ppp/3p4/4p3/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq d3 0 3">Link</a> | Blitz |
-| LeivaBau | **centrumek** | abandoned  | 27/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r3k2r/pppq1p2/3p1N2/4p2p/4P3/5QP1/PPP4P/2R2RK1 b kq - 4 21">Link</a> | Blitz |
-| Mythix54 | **centrumek** | win 🥇 | 27/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/5K1p/6p1/6P1/4kP2/6P1/8 w - - 1 49">Link</a> | Blitz |
 
 <!--END_SECTION:chessStats-->
 </div>
