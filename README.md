@@ -48,16 +48,16 @@
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 1049 | 767 | 1369 |
+| Current | 1049 | 783 | 1369 |
 | Best | 1132 | 1220 | 1369 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **centrumek** | daydreamsTrader | timeout ❌ | 29/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/5r2/pkp2P2/8/8/3Np3/PPP1R3/2K5 w - - 1 38">Link</a> | Blitz |
-| Baruchungar | **centrumek** | win 🥇 | 29/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=4kb1r/ppp2pp1/7p/8/2P5/1P2P2b/P2Q1PqP/R3R2K w k - 3 19">Link</a> | Blitz |
-| **centrumek** | k4krish20 | checkmated ❌ | 28/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3r1rk1/pp3ppp/4p3/P7/4pQ2/2P1P3/1P2KR2/R1Bq4 w - - 5 25">Link</a> | Blitz |
-| **centrumek** | fieler20 | win 🥇 | 28/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6k1/RQ3p2/7p/5N2/2P2P2/6KP/4r3/8 b - - 2 33">Link</a> | Blitz |
-| Gustoba | **centrumek** | abandoned  | 27/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=rnbqkbnr/ppp2ppp/3p4/4p3/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq d3 0 3">Link</a> | Blitz |
+| **centrumek** | nadoninho | win 🥇 | 30/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=4k3/5NQ1/5p2/5N1p/2P2P2/7P/6P1/7K b - - 0 41">Link</a> | Blitz |
+| **centrumek** | Alzaguin | win 🥇 | 30/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/R6p/6pk/4n3/5N2/4PP1P/2r3P1/6K1 b - - 2 33">Link</a> | Blitz |
+| biggerchuck | **centrumek** | timevsinsufficient ⏸️ | 30/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/8/8/2K1bpq1/8/5k2/8 b - - 0 68">Link</a> | Blitz |
+| chobabs | **centrumek** | win 🥇 | 30/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/ppp5/3b4/1P6/P2k4/1K2q3/3r4/8 w - - 3 39">Link</a> | Blitz |
+| Derek7747 | **centrumek** | stalemate ⏸️ | 30/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/8/1p6/5b1r/5k2/7p/7K w - - 8 60">Link</a> | Blitz |
 
 <!--END_SECTION:chessStats-->
 </div>
