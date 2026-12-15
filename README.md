@@ -48,16 +48,16 @@
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 1049 | 775 | 1369 |
+| Current | 1049 | 806 | 1369 |
 | Best | 1132 | 1220 | 1369 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
+| kr15boy | **centrumek** | win 🥇 | 15/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/3p3p/p3kp2/2R5/4PPp1/P3BnP1/5KQ1/8 w - - 1 38">Link</a> | Blitz |
+| faybz | **centrumek** | win 🥇 | 15/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/p3rk2/4rppp/3Q4/P7/6P1/5PKP/8 w - - 0 36">Link</a> | Blitz |
+| **centrumek** | cistoquasisempre | win 🥇 | 15/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2N5/2r5/1p2k2p/1Pp1p1p1/1r6/4P3/R1Q2PPP/2R3K1 b - - 0 33">Link</a> | Blitz |
+| **centrumek** | DrScapin | win 🥇 | 15/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6k1/1P3pp1/7p/8/8/r6P/5PP1/1R4K1 b - - 0 28">Link</a> | Blitz |
 | shqshqshqshq | **centrumek** | abandoned  | 1/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r3k2r/ppp3b1/2np1p1p/3Bp1p1/6P1/2PPP3/PP1B1PP1/R4RK1 b kq - 0 14">Link</a> | Blitz |
-| **centrumek** | BACK-END_DEV | timeout ❌ | 1/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6k1/7p/6p1/1b6/4KPP1/7P/4r3/8 w - - 1 37">Link</a> | Blitz |
-| sifurwanto | **centrumek** | win 🥇 | 1/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=4q1kr/2n1bpp1/3P4/1r3Q2/6Pp/pP2B2P/P1P5/2KR3R b - - 0 28">Link</a> | Blitz |
-| **centrumek** | nadoninho | win 🥇 | 30/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=4k3/5NQ1/5p2/5N1p/2P2P2/7P/6P1/7K b - - 0 41">Link</a> | Blitz |
-| **centrumek** | Alzaguin | win 🥇 | 30/11/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/R6p/6pk/4n3/5N2/4PP1P/2r3P1/6K1 b - - 2 33">Link</a> | Blitz |
 
 <!--END_SECTION:chessStats-->
 </div>
