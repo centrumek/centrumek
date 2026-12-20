@@ -53,11 +53,11 @@
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
+| **centrumek** | mcieciel | win 🥇 | 20/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=1R6/2p3p1/8/p3N3/k3n2p/B2RP3/P4PKP/8 b - - 0 33">Link</a> | Rapid |
+| mcieciel | **centrumek** | win 🥇 | 20/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6r1/1p3k2/p3p3/P1p1P2K/1b3p2/1P3P1r/6n1/2R3R1 w - - 1 32">Link</a> | Rapid |
 | marcoloco76 | **centrumek** | win 🥇 | 18/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=4b3/1p2k3/p1p5/1r5p/4K3/1r6/8/8 w - - 0 55">Link</a> | Blitz |
 | **centrumek** | tanono17 | win 🥇 | 18/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/p1p4p/6pk/2P5/1P3R2/P1Nb4/6PP/7K b - - 2 26">Link</a> | Blitz |
 | **centrumek** | lamGoodNotBad | timevsinsufficient ⏸️ | 18/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/5k2/R7/1R6/7P/4P3/4KP2/8 w - - 7 55">Link</a> | Blitz |
-| kr15boy | **centrumek** | win 🥇 | 15/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/3p3p/p3kp2/2R5/4PPp1/P3BnP1/5KQ1/8 w - - 1 38">Link</a> | Blitz |
-| faybz | **centrumek** | win 🥇 | 15/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/p3rk2/4rppp/3Q4/P7/6P1/5PKP/8 w - - 0 36">Link</a> | Blitz |
 
 <!--END_SECTION:chessStats-->
 </div>
