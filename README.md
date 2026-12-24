@@ -48,16 +48,16 @@
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 1049 | 811 | 1369 |
+| Current | 1049 | 893 | 1369 |
 | Best | 1132 | 1220 | 1369 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **centrumek** | Avin_12345 | resigned ❌ | 23/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r4rk1/5ppp/b3p3/p7/P1p2P1q/2PnP3/2Q3PP/R2R2K1 w - - 0 23">Link</a> | Blitz |
-| Adrianctz | **centrumek** | win 🥇 | 23/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r7/1pp2kp1/p2b3p/8/1n5N/4q3/PPP1NnPP/R2Q3K w - - 2 22">Link</a> | Blitz |
-| **centrumek** | doku212 | win 🥇 | 23/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2r2r2/1p6/p2Np2p/3p1k2/1P3P2/1P2P3/PB1K2R1/8 b - - 1 28">Link</a> | Blitz |
-| Petarung_Muslim | **centrumek** | timeout ❌ | 23/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/k1b5/P1Bp4/1K6/8/8/8 b - - 1 69">Link</a> | Blitz |
-| **centrumek** | NoelChess_11 | timeout ❌ | 23/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2K5/2R5/8/8/1r6/8/5k2/8 w - - 14 58">Link</a> | Blitz |
+| **centrumek** | MrRakhman | win 🥇 | 24/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=R7/3N2p1/5rk1/8/8/P5R1/3K3Q/8 b - - 8 60">Link</a> | Blitz |
+| brcst0 | **centrumek** | win 🥇 | 24/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/2k5/8/4p1p1/4PpP1/3K1b2/8/7q w - - 0 54">Link</a> | Blitz |
+| **centrumek** | Kirill-Milentev | win 🥇 | 24/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5r2/8/2p5/2R2R2/6pP/3k2P1/4rPK1/8 b - - 4 47">Link</a> | Blitz |
+| **centrumek** | DanieleTesta2 | win 🥇 | 24/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/8/5k2/R3R3/3KN1b1/P5P1/8 b - - 8 58">Link</a> | Blitz |
+| Henriqueex2 | **centrumek** | win 🥇 | 24/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3r1rk1/5ppp/4p3/2bp4/2P5/1P6/P4PPP/R4RK1 w - - 0 19">Link</a> | Blitz |
 
 <!--END_SECTION:chessStats-->
 </div>
