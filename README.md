@@ -48,16 +48,16 @@
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 1049 | 893 | 1369 |
+| Current | 1049 | 901 | 1369 |
 | Best | 1132 | 1220 | 1369 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
+| **centrumek** | Kapsel011 | win 🥇 | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/kQK5/8/8/8/8/8/8 b - - 14 83">Link</a> | Rapid |
+| **centrumek** | DJTISYOURPRESIDENT | timeout ❌ | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/r7/6pk/7p/4P3/8/3q1PPP/5RK1 w - - 0 40">Link</a> | Blitz |
+| sivakumark28g | **centrumek** | win 🥇 | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5rr1/4R3/pkp1R2p/1p4p1/8/3P2P1/PPP3KP/8 w - - 9 30">Link</a> | Blitz |
+| EliSusiV | **centrumek** | win 🥇 | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=4k3/8/7R/5PK1/6P1/8/5r2/8 w - - 7 64">Link</a> | Blitz |
 | **centrumek** | MrRakhman | win 🥇 | 24/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=R7/3N2p1/5rk1/8/8/P5R1/3K3Q/8 b - - 8 60">Link</a> | Blitz |
-| brcst0 | **centrumek** | win 🥇 | 24/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/2k5/8/4p1p1/4PpP1/3K1b2/8/7q w - - 0 54">Link</a> | Blitz |
-| **centrumek** | Kirill-Milentev | win 🥇 | 24/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5r2/8/2p5/2R2R2/6pP/3k2P1/4rPK1/8 b - - 4 47">Link</a> | Blitz |
-| **centrumek** | DanieleTesta2 | win 🥇 | 24/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/8/5k2/R3R3/3KN1b1/P5P1/8 b - - 8 58">Link</a> | Blitz |
-| Henriqueex2 | **centrumek** | win 🥇 | 24/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=3r1rk1/5ppp/4p3/2bp4/2P5/1P6/P4PPP/R4RK1 w - - 0 19">Link</a> | Blitz |
 
 <!--END_SECTION:chessStats-->
 </div>
