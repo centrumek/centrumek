@@ -48,16 +48,16 @@
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 1049 | 901 | 1369 |
+| Current | 1049 | 948 | 1369 |
 | Best | 1132 | 1220 | 1369 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **centrumek** | Kapsel011 | win 🥇 | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/kQK5/8/8/8/8/8/8 b - - 14 83">Link</a> | Rapid |
-| **centrumek** | DJTISYOURPRESIDENT | timeout ❌ | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/r7/6pk/7p/4P3/8/3q1PPP/5RK1 w - - 0 40">Link</a> | Blitz |
-| sivakumark28g | **centrumek** | win 🥇 | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=5rr1/4R3/pkp1R2p/1p4p1/8/3P2P1/PPP3KP/8 w - - 9 30">Link</a> | Blitz |
-| EliSusiV | **centrumek** | win 🥇 | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=4k3/8/7R/5PK1/6P1/8/5r2/8 w - - 7 64">Link</a> | Blitz |
-| **centrumek** | MrRakhman | win 🥇 | 24/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=R7/3N2p1/5rk1/8/8/P5R1/3K3Q/8 b - - 8 60">Link</a> | Blitz |
+| **centrumek** | RibasChess | win 🥇 | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=1Q2k3/2Q5/8/6K1/8/8/8/8 b - - 14 80">Link</a> | Blitz |
+| **centrumek** | MeMika06 | win 🥇 | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2kr1r2/2p1N2p/p1q2n2/3p4/1P4p1/2P3P1/P1Q2P1P/R4RK1 b - - 2 23">Link</a> | Blitz |
+| bkersch14 | **centrumek** | checkmated ❌ | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=1R2k3/p5r1/2p1K3/8/2P5/5p2/PP6/8 b - - 1 37">Link</a> | Blitz |
+| **centrumek** | indydrafter | win 🥇 | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/k7/R7/1Q4P1/8/2K5/8 b - - 8 56">Link</a> | Blitz |
+| armandoqf | **centrumek** | timeout ❌ | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/pp2k2Q/8/2P5/5p2/5P1K/2P5/8 b - - 2 48">Link</a> | Blitz |
 
 <!--END_SECTION:chessStats-->
 </div>
