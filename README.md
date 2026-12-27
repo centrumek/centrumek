@@ -48,16 +48,16 @@
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 1049 | 948 | 1369 |
+| Current | 1049 | 956 | 1369 |
 | Best | 1132 | 1220 | 1369 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
+| **centrumek** | Cheekung | win 🥇 | 26/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/3R4/5pk1/8/8/3KR2P/2r5/8 b - - 2 59">Link</a> | Blitz |
+| Izabelaja | **centrumek** | timevsinsufficient ⏸️ | 26/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/5K2/8/8/4r1k1/5p2/4n3/8 b - - 1 67">Link</a> | Blitz |
 | **centrumek** | RibasChess | win 🥇 | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=1Q2k3/2Q5/8/6K1/8/8/8/8 b - - 14 80">Link</a> | Blitz |
 | **centrumek** | MeMika06 | win 🥇 | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2kr1r2/2p1N2p/p1q2n2/3p4/1P4p1/2P3P1/P1Q2P1P/R4RK1 b - - 2 23">Link</a> | Blitz |
 | bkersch14 | **centrumek** | checkmated ❌ | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=1R2k3/p5r1/2p1K3/8/2P5/5p2/PP6/8 b - - 1 37">Link</a> | Blitz |
-| **centrumek** | indydrafter | win 🥇 | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/k7/R7/1Q4P1/8/2K5/8 b - - 8 56">Link</a> | Blitz |
-| armandoqf | **centrumek** | timeout ❌ | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/pp2k2Q/8/2P5/5p2/5P1K/2P5/8 b - - 2 48">Link</a> | Blitz |
 
 <!--END_SECTION:chessStats-->
 </div>
