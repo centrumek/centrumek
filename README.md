@@ -48,16 +48,16 @@
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 1049 | 956 | 1369 |
+| Current | 1049 | 948 | 1369 |
 | Best | 1132 | 1220 | 1369 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **centrumek** | Cheekung | win 🥇 | 26/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/3R4/5pk1/8/8/3KR2P/2r5/8 b - - 2 59">Link</a> | Blitz |
-| Izabelaja | **centrumek** | timevsinsufficient ⏸️ | 26/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/5K2/8/8/4r1k1/5p2/4n3/8 b - - 1 67">Link</a> | Blitz |
-| **centrumek** | RibasChess | win 🥇 | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=1Q2k3/2Q5/8/6K1/8/8/8/8 b - - 14 80">Link</a> | Blitz |
-| **centrumek** | MeMika06 | win 🥇 | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=2kr1r2/2p1N2p/p1q2n2/3p4/1P4p1/2P3P1/P1Q2P1P/R4RK1 b - - 2 23">Link</a> | Blitz |
-| bkersch14 | **centrumek** | checkmated ❌ | 25/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=1R2k3/p5r1/2p1K3/8/2P5/5p2/PP6/8 b - - 1 37">Link</a> | Blitz |
+| **centrumek** | soumya1ranjan0 | resigned ❌ | 27/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=rn3rk1/5pbp/b3p1p1/p3N3/Pppq4/7P/1PBK1PP1/R1BN3R w - - 0 19">Link</a> | Blitz |
+| killerpawnjs | **centrumek** | win 🥇 | 27/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/2pp3p/2k5/1p1bKr1p/5r1P/8/8/8 w - - 8 46">Link</a> | Blitz |
+| SHIvnAth8 | **centrumek** | win 🥇 | 27/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=rnb1kbnr/ppp2ppp/8/3p4/3P3P/1NP1pPq1/PP2P1P1/R1BQKBNR w KQkq - 1 7">Link</a> | Blitz |
+| Mr_paNda997 | **centrumek** | resigned ❌ | 27/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=Q1k2b2/8/1B1p4/2pPp3/4P1P1/8/3P2P1/5K2 b - - 0 40">Link</a> | Blitz |
+| **centrumek** | Roland9806 | resigned ❌ | 27/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6k1/p1p2pp1/8/1r4b1/6R1/P1p5/5PK1/8 w - - 0 30">Link</a> | Blitz |
 
 <!--END_SECTION:chessStats-->
 </div>
