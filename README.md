@@ -48,16 +48,16 @@
 
 | Type | Rapid ⏲️ | Blitz ⚡ | Bullet 🔫 |
 |:---:|:---:|:---:|:---:|
-| Current | 1049 | 925 | 1369 |
+| Current | 1049 | 941 | 1369 |
 | Best | 1132 | 1220 | 1369 |
 
 | White ⚪ | Black ⚫ | Result 🏆 | Date 📅 | Position 🗺️ | Type 🕕 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
+| ebok32 | **centrumek** | win 🥇 | 29/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=6KQ/4kp2/p3p3/4q3/8/8/8/8 w - - 0 62">Link</a> | Blitz |
+| JorgeRibeirinho73 | **centrumek** | win 🥇 | 29/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r1b1kb1r/2p2pp1/p2p4/1p6/3QPBp1/1B6/PPP2PP1/RN2R1Kq w kq - 3 14">Link</a> | Blitz |
+| mojoejo | **centrumek** | insufficient ⏸️ | 29/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/8/8/2K5/k3B3/8/8/8 b - - 0 56">Link</a> | Blitz |
 | **centrumek** | goonies1234567 | checkmated ❌ | 28/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=rn2k2r/ppp2ppp/1b6/4p3/4P3/2P5/PnQNKqB1/RN2R3 w kq - 3 21">Link</a> | Blitz |
 | **centrumek** | randythegammerjohnson | win 🥇 | 28/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=q7/P5kp/1Np3p1/2Pp3n/3P1r2/5P2/6PP/R3Q1K1 b - - 4 39">Link</a> | Blitz |
-| **centrumek** | nithran2608 | abandoned  | 28/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=1k6/1pp4p/4pP2/8/8/7P/1r4r1/5K2 w - - 0 34">Link</a> | Blitz |
-| Fil_gambit21 | **centrumek** | resigned ❌ | 28/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=r1b1kbnr/pppp1ppp/8/6B1/3QP3/8/PPP2PPP/RN2KB1R b KQkq - 0 6">Link</a> | Blitz |
-| **centrumek** | drporterstein | timeout ❌ | 27/12/2026 | <a href="http://www.ee.unb.ca/cgi-bin/tervo/fen.pl?select=8/6p1/8/3K3k/3p4/2b4p/3R4/3r4 w - - 3 57">Link</a> | Blitz |
 
 <!--END_SECTION:chessStats-->
 </div>
